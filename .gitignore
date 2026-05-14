@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Raw local data is too large for a normal GitHub repo.
+zomato.csv
+*.zip
+data/raw/*
+!data/raw/.gitkeep
+
+# Generated model binaries can be recreated from the pipeline.
+project_2_predictive_modeling/models/*.joblib
+models/*.joblib

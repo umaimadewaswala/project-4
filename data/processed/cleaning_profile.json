@@ -1,0 +1,26 @@
+{
+  "raw_rows": 51717,
+  "raw_columns": 13,
+  "duplicate_rows_before": 85,
+  "missing_values_before": {
+    "address": 0,
+    "name": 0,
+    "online_order": 0,
+    "book_table": 0,
+    "rate": 7775,
+    "votes": 0,
+    "location": 21,
+    "rest_type": 227,
+    "dish_liked": 28078,
+    "cuisines": 45,
+    "approx_cost(for two people)": 346,
+    "listed_in(type)": 0,
+    "listed_in(city)": 0
+  },
+  "rows_after_duplicate_removal": 13295,
+  "duplicate_rows_removed": 38422,
+  "rating_missing_after_parse": 3331,
+  "cost_missing_after_imputation": 0,
+  "cost_99th_percentile_cap": 2000.0,
+  "votes_99th_percentile_cap": 2651.4199999999964
+}
